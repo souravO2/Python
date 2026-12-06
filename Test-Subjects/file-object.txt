@@ -1,0 +1,5 @@
+1. This is a text file for file objects
+2. with multiple lines of data
+3. third line
+4. fourth line
+5. fifth line.

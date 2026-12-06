@@ -1,0 +1,6 @@
+.venv
+/src
+
+# .python-version
+
+.idea
