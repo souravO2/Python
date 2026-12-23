@@ -23,3 +23,4 @@ sentence3 = f"This is {p1.name}, {p1.age} years old, from {p1.series.title()} se
 for i in range(1,11):
   sentence = f"The value is {i}"
   print(sentence)
+
