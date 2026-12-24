@@ -31,7 +31,8 @@ space = greeting + " " + whom
 print(space)  # Hello sourav
 
 # best way
-formatting = f"{greeting} {whom.title()}"  # prev : "{} {}".format(greeting,whom)
+# prev : "{} {}".format(greeting,whom)
+formatting = f"{greeting} {whom.title()}"
 print(formatting)  # Hello Sourav
 
 

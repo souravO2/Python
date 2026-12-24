@@ -3,10 +3,10 @@
 
 # normal way
 def square_numbers(nums):
-    result = []
-    for i in nums:
-        result.append(i * i)
-    return result
+  result = []
+  for i in nums:
+    result.append(i * i)
+  return result
 
 
 my_nums = square_numbers([1, 2, 3, 4, 5])
@@ -15,8 +15,8 @@ print(my_nums)  # [1, 4, 9, 16, 25]
 
 # generator
 def square_numbers_by_gen(nums):
-    for i in nums:
-        yield (i * i)
+  for i in nums:
+    yield (i * i)
 
 
 nums = square_numbers_by_gen([1, 2, 3, 4, 5])
@@ -28,7 +28,7 @@ print(next(nums))  # 25
 print(next(nums))  # error
 
 for num in nums:
-    print(num)
+  print(num)
 
 # list comprehension
 my_numbers = [x * x for x in [1, 2, 3, 4, 5]]

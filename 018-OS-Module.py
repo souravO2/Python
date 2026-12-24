@@ -1,7 +1,8 @@
+from datetime import datetime
 import os
 
 print(
-  os.getcwd()
+    os.getcwd()
 )  # gets the current working directory / /home/sourav/Documents/Projects/Python
 
 # to change working directory
@@ -25,7 +26,6 @@ os.rename("OS-Demo", "OS-Demonstration")
 print(os.stat("OS-Demonstration").st_size)  # in bytes
 mod_time = os.stat("OS-Demonstraion").st_mtime  # last modification timestamp
 # to make it human readable
-from datetime import datetime
 
 print(datetime.fromtimestamp(mod_time))
 
@@ -54,4 +54,5 @@ print(os.path.isdir("/home/sourav/"))  # boolean value
 print(os.path.isfile("/home/sourav/"))  # boolean value
 
 # to split path and extension
-print(os.path.splitext("/home/sourav/py-text.txt"))  # ('/home/sourav/py-text', '.txt')
+# ('/home/sourav/py-text', '.txt')
+print(os.path.splitext("/home/sourav/py-text.txt"))

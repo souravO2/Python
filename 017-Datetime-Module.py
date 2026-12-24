@@ -42,9 +42,8 @@ print(dt_utcnow)  # prints current time at +00:00
 
 dt_dhaka = dt_utcnow.astimezone(pytz.timezone("Asia/Dhaka"))
 print(dt_dhaka)  # prints current time at +06:00
-print(datetime.datetime.now(pytz.timezone("Asia/Dhaka")))  # also prints current time
-
-
+# also prints current time
+print(datetime.datetime.now(pytz.timezone("Asia/Dhaka")))
 
 
 # Directive |	Description |	Example

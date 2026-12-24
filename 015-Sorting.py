@@ -1,4 +1,5 @@
 # list
+from operator import attrgetter
 li = [9, 1, 8, 2, 7, 3, 5, 6, 3, 8]
 
 # sorted() func return a new list , while the .sort() method sorts the list and returns none
@@ -31,13 +32,13 @@ print(s_li)  # [1, 2, 3, -4, -5, -6]
 
 
 class Employee:
-    def __init__(self, name, age, salary):
-        self.name = name
-        self.age = age
-        self.salary = salary
+  def __init__(self, name, age, salary):
+    self.name = name
+    self.age = age
+    self.salary = salary
 
-    def __repr__(self):
-        return f"{self.name},{self.age},${self.salary}"
+  def __repr__(self):
+    return f"{self.name},{self.age},${self.salary}"
 
 
 e1 = Employee("Carl", 37, 70000)
@@ -48,11 +49,11 @@ employees = [e1, e2, e3]
 
 
 def e_name(emp):
-    return emp.name
+  return emp.name
 
 
 def e_salary(emp):
-    return emp.salary
+  return emp.salary
 
 
 s_employees = sorted(employees, key=e_name)  # key takes a function
@@ -65,7 +66,6 @@ s_employees = sorted(employees, key=lambda e: e.name)
 print(s_employees)
 
 # using built in module
-from operator import attrgetter
 
 s_employees = sorted(employees, key=attrgetter("age"), reverse=True)
 print(s_employees)

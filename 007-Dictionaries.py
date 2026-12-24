@@ -42,15 +42,15 @@ print(popped)  # 04
 print(len(student))  # 4
 
 print(student.keys())  # dict_keys(['name', 'age', 'courses', 'phone'])
-print(student.values())  # dict_values(['Ornab', 18, ['Math', 'CompSci'], '0152323'])
+# dict_values(['Ornab', 18, ['Math', 'CompSci'], '0152323'])
+print(student.values())
 print(
     student.items()
 )  # dict_items([('name', 'Ornab'), ('age', 18), ('courses', ['Math', 'CompSci']), ('phone', '0152323')])
 
 # looping
 for key in student:
-    print(key)  # name age courses phone
+  print(key)  # name age courses phone
 
-for key,value in student.items():
-  print(key,value) # key value pairs
-  
+for key, value in student.items():
+  print(key, value)  # key value pairs

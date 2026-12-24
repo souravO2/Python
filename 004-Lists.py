@@ -29,7 +29,8 @@ courses.insert(0, "JavaScript")
 print(courses)  # added js at 0
 
 artsCourses = ["Arts", "Human Relations"]
-courses.insert(0, artsCourses)  # inserts the list inside the list (list inside list)
+# inserts the list inside the list (list inside list)
+courses.insert(0, artsCourses)
 print(courses)  # [['Arts,'HR'],...]
 
 courses.extend(artsCourses)  # adds the list's value at end
@@ -72,13 +73,13 @@ print(6 in numbers)  # true
 print(9 in numbers)  # false
 
 for item in numbers:  # gives all list values one by one in newline
-    print(item)  # tabbing is must
+  print(item)  # tabbing is must
 
 for index, course in enumerate(numbers):  # gives access to the index
-    print(index, course)
+  print(index, course)
 
 for index, course in enumerate(numbers, start=1):  # starts indexing from 1
-    print(index, course)
+  print(index, course)
 
 # list to string
 courses_str = ", ".join(courses)  # comma separated string from list
@@ -89,6 +90,6 @@ new_list = courses_str.split(", ")
 print(new_list)
 
 
-#Empty Lists
+# Empty Lists
 empty_list = []
 empty_list = list()

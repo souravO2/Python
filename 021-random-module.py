@@ -133,18 +133,18 @@ states = [
 ]
 
 for num in range(5):
-    first = random.choice(first_names)
-    last = random.choice(last_names)
+  first = random.choice(first_names)
+  last = random.choice(last_names)
 
-    phone = f"{random.randint(100,999)}-555-{random.randint(1000,9999)}"
+  phone = f"{random.randint(100, 999)}-555-{random.randint(1000, 9999)}"
 
-    street_num = random.randint(100, 999)
-    street = random.choice(street_names)
-    city = random.choice(fake_cities)
-    state = random.choice(states)
-    zip_code = random.randint(10000, 99999)
-    address = f"{street_num} {street}, {city} {state} {zip_code}"
+  street_num = random.randint(100, 999)
+  street = random.choice(street_names)
+  city = random.choice(fake_cities)
+  state = random.choice(states)
+  zip_code = random.randint(10000, 99999)
+  address = f"{street_num} {street}, {city} {state} {zip_code}"
 
-    email = first.lower() + last.lower() + "@email.com"
+  email = first.lower() + last.lower() + "@email.com"
 
-    print(f"{first} {last}\n{phone}\n{address}\n{email}\n")
+  print(f"{first} {last}\n{phone}\n{address}\n{email}\n")

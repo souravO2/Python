@@ -8,13 +8,13 @@ greet = "hello"
 
 
 def text():
-    global greet  # telling to change the global greet as the local, also if no global variable exist it still works outside local scope for this
-    greet = "not hello"
-    x = "local x"
-    y = "local y"  # local scope
-    print(y)  # local y
-    print(x)  # local x
-    print(greet)  # not hello
+  global greet  # telling to change the global greet as the local, also if no global variable exist it still works outside local scope for this
+  greet = "not hello"
+  x = "local x"
+  y = "local y"  # local scope
+  print(y)  # local y
+  print(x)  # local x
+  print(greet)  # not hello
 
 
 text()
@@ -25,15 +25,15 @@ print(greet)  # not  hello
 
 # enclosing (nested functions)
 def outer():
-    x = "outer x"
+  x = "outer x"
 
-    def inner():
-        # nonlocal x # changes the outer x
-        x = "inner x"
-        print(x)  # if inner x didn't exsited then it would print outer x
+  def inner():
+    # nonlocal x # changes the outer x
+    x = "inner x"
+    print(x)  # if inner x didn't exsited then it would print outer x
 
-    inner()
-    print(x)
+  inner()
+  print(x)
 
 
 outer()  # inner x, outer x
